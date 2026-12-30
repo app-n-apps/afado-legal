@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo &amp; Face Data Policy — Afado</title>
+<style>* { box-sizing: border-box; }
+body { margin: 0; background: #f5f5f7; color: #1d1d1f; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; overflow-wrap: anywhere; }
+header, main, footer { width: 100%; max-width: 780px; margin: auto; padding: 24px; }
+header { border-bottom: 1px solid #d2d2d7; }
+nav { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+a { color: #075aaf; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #075aaf; outline-offset: 4px; }
+main { background: #fff; }
+h1 { font-size: clamp(1.8rem, 6vw, 2.4rem); line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 30px; }
+li { margin-bottom: 10px; }
+ol, ul { padding-left: 24px; }
+table { display: block; overflow-x: auto; border-collapse: collapse; overflow-wrap: normal; }
+th, td { border: 1px solid #d2d2d7; padding: 8px; text-align: left; vertical-align: top; min-width: 130px; }
+.meta, footer { color: #52525b; font-size: .9rem; }
+</style>
+</head>
+<body>
+<header><nav aria-label="Legal and support"><a href="index.html">Afado</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a><a href="photo-face-data-policy.html">Photo &amp; Face Data Policy</a><a href="support.html">Support</a></nav></header>
+<main id="main">
+<h1>Photo &amp; Face Data Policy</h1>
+<p><strong>Effective date:</strong> December 30, 2026</p>
+<p><strong>Developer:</strong> app-n-apps ("we") · <strong>Contact:</strong> <a href="mailto:playnowthisgame@gmail.com">playnowthisgame@gmail.com</a></p>
+<p>This page covers the selfie you use for an AI haircut preview in Afado. Everything else is in the Privacy Policy.</p>
+<h2>What we take from your face</h2>
+<ul>
+<li>On your phone, before sending: the position and size of the face in the frame, the tilt and turn of the head, and the brightness of the picture. They are used to accept or reject the photo and are not saved or sent.</li>
+<li>We do not create a faceprint or face template, do not identify or recognise anyone, and do not rate appearance.</li>
+<li>The AI model receives the whole photo to draw a new haircut on it.</li>
+</ul>
+<h2>When a photo is sent</h2>
+<p>Only after all of this: you choose a preview, you are not marked as under 18, you confirm you are 18 or older, and you agree to the processing of your face photo. Use a photo of yourself only.</p>
+<p>The photo is reduced to at most 1024 pixels on the long side, and its EXIF, XMP and IPTC metadata is removed.</p>
+<h2>Photo recipients</h2>
+<ul>
+<li><strong>Google Cloud</strong> — runs our server. The photo is held in memory while your request runs; our server does not keep it and does not write it to a database, file storage or our logs.</li>
+<li><strong>OpenRouter</strong> — passes the request to the model provider, with data collection not allowed. It publishes that it retains prompts only if the account opts in, or for CSAM review, reporting and related legal preservation.</li>
+<li><strong>Microsoft Azure</strong> — MAI image model. It does not keep your photo (zero data retention is required on every request).</li>
+<li><strong>OpenAI</strong> — GPT Image model. It may keep the photo for up to 30 days for abuse monitoring.</li>
+</ul>
+<p>A preview goes to Microsoft Azure or OpenAI, depending on the haircut, whether "Thinning or receding hair" is on, and whether it is a redo. If the first does not answer, the photo is also sent to OpenAI.</p>
+<h2>Where the pictures live</h2>
+<ul>
+<li>Your photo and the result are saved on your phone, in the app's folder, excluded from backups.</li>
+<li>A photo waiting for a retry stays on the phone and is erased when you withdraw consent, give up on the retry, or delete your data.</li>
+<li>Our server returns the result and keeps no copy of either picture.</li>
+<li>A record of each request (no picture: haircut, time, status, whether "thinning" was on) is kept for 90 days.</li>
+<li>You delete looks in My Looks, one by one or all at once.</li>
+<li>Apart from the preview itself, a picture leaves the app only if you share it yourself. A report carries no picture.</li>
+</ul>
+<h2>Withdrawing consent and deleting</h2>
+<p>Withdraw consent at any time in the app: no more photos are sent, and a preview still being sent is cancelled. A provider may already have received a photo sent before that. "Delete my data" erases your pictures from the phone; see the Privacy Policy for what stays on the server.</p>
+<h2>Retention schedule</h2>
+<ul>
+<li>By us: the photo only while the request runs.</li>
+<li>By Microsoft Azure: not kept.</li>
+<li>By OpenAI: up to 30 days.</li>
+<li>On your phone: until you delete the look, delete your data, or remove the app.</li>
+</ul>
+<p>We do not hold a copy of the photo, so there is nothing for us to destroy later: when the request ends, the photo is gone from our server's memory. We do not sell, lease or trade photos, and we do not use them to train AI models.</p>
+<p>The consent you give in the app before the first preview is your permission for this processing. It names the companies that receive the photo. We keep a record of when it was given or withdrawn, without the photo.</p>
+</main>
+<footer>© 2026 app-n-apps · <a href="mailto:playnowthisgame@gmail.com">playnowthisgame@gmail.com</a></footer>
+</body>
+</html>

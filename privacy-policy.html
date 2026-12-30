@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Afado</title>
+<style>* { box-sizing: border-box; }
+body { margin: 0; background: #f5f5f7; color: #1d1d1f; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; overflow-wrap: anywhere; }
+header, main, footer { width: 100%; max-width: 780px; margin: auto; padding: 24px; }
+header { border-bottom: 1px solid #d2d2d7; }
+nav { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+a { color: #075aaf; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #075aaf; outline-offset: 4px; }
+main { background: #fff; }
+h1 { font-size: clamp(1.8rem, 6vw, 2.4rem); line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 30px; }
+li { margin-bottom: 10px; }
+ol, ul { padding-left: 24px; }
+table { display: block; overflow-x: auto; border-collapse: collapse; overflow-wrap: normal; }
+th, td { border: 1px solid #d2d2d7; padding: 8px; text-align: left; vertical-align: top; min-width: 130px; }
+.meta, footer { color: #52525b; font-size: .9rem; }
+</style>
+</head>
+<body>
+<header><nav aria-label="Legal and support"><a href="index.html">Afado</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a><a href="photo-face-data-policy.html">Photo &amp; Face Data Policy</a><a href="support.html">Support</a></nav></header>
+<main id="main">
+<h1>Privacy Policy</h1>
+<p><strong>Effective date:</strong> December 30, 2026</p>
+<p><strong>Developer:</strong> app-n-apps ("we") · <strong>Contact:</strong> <a href="mailto:playnowthisgame@gmail.com">playnowthisgame@gmail.com</a></p>
+<p>Afado is an iPhone app with two parts: home clipper plans, and an AI preview of a haircut on your own selfie.</p>
+<h2>The short version</h2>
+<ul>
+<li>Clipper plans work without a photo, without the age question and without consent.</li>
+<li>A photo leaves your phone only for an AI preview, after you confirm you are 18 or older and agree.</li>
+<li>We don't keep your photo. OpenAI may keep it for up to 30 days for abuse monitoring.</li>
+<li>You need no email, name or password. The app uses an anonymous account.</li>
+<li>We use analytics, purchase, install-measurement and screen-replay services, listed below. We show no ads, do not sell your data, and do not track you across other companies' apps.</li>
+</ul>
+<h2>What stays on your phone</h2>
+<ul>
+<li>Your selfies and results. They are stored in the app's own folder, excluded from device backups.</li>
+<li>The list of your saved looks (haircut, date, a random request number).</li>
+<li>Your settings: the clipper guards you own, whether you agreed to photo processing, yes/no age flags, and which plan's step-by-step mode you took for free.</li>
+<li>A report that could not be sent because there was no connection: the request number, the reason and your email if you typed one. It waits in the app's folder, excluded from backups, and is sent when you are back online.</li>
+<li>Before a photo is sent, the phone checks it: one face, large enough, head not turned too far, enough light. This check runs on the device. We do not create or store a faceprint.</li>
+</ul>
+<h2>What leaves your phone for an AI preview</h2>
+<ul>
+<li>The photo you took or picked, reduced to at most 1024 pixels on the long side, with EXIF, XMP and IPTC metadata removed. The app sees only the photo you pick, not your library.</li>
+<li>The haircut you chose, and whether you switched on "Thinning or receding hair".</li>
+<li>A random request number, the version of the consent text you agreed to, and Apple's signed proof of your app download (used to count the free preview).</li>
+</ul>
+<p>The companies that receive the photo also receive a text instruction describing the haircut and, if you switched it on, that the hair is thinning. They do not receive your account number or purchase data from us.</p>
+<h2>Photo recipients</h2>
+<ul>
+<li><strong>Google Cloud</strong> — runs our server (Firebase Cloud Functions). The photo is held in memory while your request runs; our server does not keep it and does not write it to a database, file storage or our logs.</li>
+<li><strong>OpenRouter</strong> — passes the request to the model provider. We tell it not to allow data collection. It publishes that it retains prompts only if the account opts in, or for CSAM review, reporting and related legal preservation.</li>
+<li><strong>Microsoft Azure</strong> — runs the MAI image model. It does not keep your photo: we require zero data retention on every request sent to it.</li>
+<li><strong>OpenAI</strong> — runs the GPT Image model. It may keep the photo for up to 30 days for abuse monitoring.</li>
+</ul>
+<p>Your photo goes to Microsoft Azure or to OpenAI, depending on the haircut, whether "Thinning or receding hair" is on, and whether it is a redo. If the first model does not answer, the same photo is sent to OpenAI as a backup, so one preview can reach both.</p>
+<h2>What our server stores</h2>
+<p>No photo is stored. To run the service we keep:</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Why</th>
+<th>How long</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anonymous account identifier (Firebase Authentication)</td>
+<td>to tell one install from another</td>
+<td>until you delete your data</td>
+</tr>
+<tr>
+<td>Request log: scrambled (keyed-hash) account identifier, request number, haircut, whether "thinning" was on, model used, status, cost, time</td>
+<td>limits, retries, costs</td>
+<td>90 days, then removed by a daily cleanup</td>
+</tr>
+<tr>
+<td>Reports you send: reason, request number, scrambled identifier, your email only if you typed one</td>
+<td>to answer you and act on abuse</td>
+<td>90 days</td>
+</tr>
+<tr>
+<td>Consent record: scrambled identifier, that you confirmed 18+, consent version, time of consent or withdrawal</td>
+<td>to prove consent</td>
+<td>for as long as we need to be able to prove it; there is no automatic deletion</td>
+</tr>
+<tr>
+<td>Usage counters for free and paid previews (the free one is kept under a keyed hash of Apple's identifier for your app download or, if the app could not provide it, under the scrambled account identifier)</td>
+<td>so limits hold after reinstalling</td>
+<td>for as long as we offer previews; there is no automatic deletion</td>
+</tr>
+<tr>
+<td>Link between your anonymous account and your free preview counter (that keyed hash)</td>
+<td>to count the free preview</td>
+<td>until you delete your data</td>
+</tr>
+<tr>
+<td>Times of your recent preview requests, under the scrambled identifier</td>
+<td>to limit how often requests are made</td>
+<td>until you delete your data</td>
+</tr>
+<tr>
+<td>Times of your recent reports, under the scrambled identifier</td>
+<td>to limit how often reports are sent</td>
+<td>until you delete your data, or removed by the cleanup 90 days after your last report</td>
+</tr>
+<tr>
+<td>Daily count of preview attempts given back after a server error, kept under your purchase identifier, under the keyed hash of Apple's identifier for your app download or, without either, under the scrambled account identifier</td>
+<td>to limit how many failed attempts are given back</td>
+<td>2 days, then removed by a daily cleanup; the one under your account identifier also when you delete your data</td>
+</tr>
+<tr>
+<td>Subscription data from Apple: product, transaction identifiers, dates, refunds, limits</td>
+<td>to unlock Pro and count previews</td>
+<td>the entry tied to your account: until you delete your data; the purchase record: no automatic deletion</td>
+</tr>
+</tbody>
+</table>
+<p>Technical logs of the server contain error codes, event names and report numbers, not photos or emails. Google Cloud, which runs the server, also logs each request: the IP address, the time, the address requested, the result and the app's technical signature (user agent). These logs are kept for 30 days. Google Cloud's own audit logs of administrative actions are kept for 400 days.</p>
+<p>The server accepts requests only with a valid Firebase App Check token. To get it, the app uses Apple's App Attest, which confirms that the request comes from a genuine copy of Afado.</p>
+<h2>Age</h2>
+<p>Previews are for adults (18+). Where Apple offers an age range check, the app uses it; otherwise you confirm it yourself. The app keeps only yes/no flags. Your age or age range is not sent to us.</p>
+<h2>Deleting your data</h2>
+<p>"Delete my data" is in Settings. It first asks our server to erase: your request log, your reports, your subscription entry, the recorded times of your requests and reports, the daily count of returned attempts if it is kept under your account identifier, the link between your account and your purchase or free counter, and the anonymous account itself. Then it removes from your phone your photos, looks and reports waiting to be sent, erases crash reports not yet sent, resets the app's installation identifier, and switches your photo consent off. If the server cannot confirm, nothing is removed from the phone and you can try again. Your age flags, clipper guards and chosen free plan stay on the phone.</p>
+<p>It does <strong>not</strong> remove:</p>
+<ul>
+<li>the preview counters and the purchase record: they stay so that deleting does not grant new free previews or reset paid limits. The counter of previews used in a subscription period and the purchase record are kept without your account identifier. The counter of your free preview is kept under a keyed hash of Apple's identifier for your app download or, if the app could not provide it, under the scrambled account identifier. Counters for test (sandbox) purchases are kept under the scrambled account identifier and the date;</li>
+<li>the daily count of returned attempts kept under your purchase identifier or Apple's identifier: the daily cleanup removes it once it is 2 days old;</li>
+<li>the record that consent was given (marked as withdrawn): it stays as proof that consent was given and withdrawn;</li>
+<li>daily spending totals, which hold no information about you: they stay to control our costs;</li>
+<li>usage, purchase, install and crash data and screen replays already sent to the services listed under "Services in the app". Deleting your data resets the identifiers the app uses with Firebase, Amplitude and Apphud and erases crash reports not yet sent, but it does not erase what those services already hold. Write to us if you want us to ask for its deletion.</li>
+</ul>
+<p><strong>Deleting data does not cancel your subscription.</strong> Cancel it in iPhone Settings → your name → Subscriptions.</p>
+<p>You can also withdraw consent without deleting anything. After that no more photos are sent.</p>
+<h2>Purchases</h2>
+<p>Payments are handled by Apple. We do not receive your card details. We receive Apple's signed purchase records and store the subscription data listed above.</p>
+<h2>Usage events</h2>
+<p>The app notes what happens in it: the app being opened, plans opened and completed, guards saved, previews started, finished or failed, photo check failures, the age and consent sheet and your choice, paywall, purchase and restore actions, sharing, reports (the reason only), barber search, data deletion and server errors. It adds the app version, App Store country, how the app was installed, subscription status and whether photo consent is on. Events carry no photo, no email, no age and nothing about thinning hair. They are sent to Amplitude with your anonymous account identifier.</p>
+<h2>Screen replay</h2>
+<p>We use Microsoft Clarity to see how people use the app: it records the screens you open and your taps and scrolling, so we can find what is confusing or broken. Recording is paused on screens that show your photo, a preview or your email, and while the camera or photo picker is open. Those areas are also marked to be masked. We do not send Clarity your account identifier or purchases. Microsoft states that it keeps replays for 30 days, and click data and replays we label or mark as favorite for 9 months. See the Microsoft Privacy Statement: <a href="https://privacy.microsoft.com/privacystatement">https://privacy.microsoft.com/privacystatement</a></p>
+<h2>Links that leave the app</h2>
+<p>"Find a barber nearby" opens a search for "barber shop" in Apple Maps. Afado does not ask for or read your location. "Contact support" opens your mail app. Sharing uses the system share sheet, and only you choose where a picture goes.</p>
+<h2>Services in the app</h2>
+<ul>
+<li>Apple's StoreKit, camera, photo picker and age range services.</li>
+<li>Google's Firebase Crashlytics and the Firebase Sessions component that comes with it. In ordinary use, when a session starts, the app sends a short technical message even if nothing went wrong: an identifier of this installation and a Firebase token for it, session identifiers and number, the time, the device model, the iOS and app versions, the app identifier and the SDK version. It is used to count how many app sessions finish without a crash. If the app crashes or hits a serious error, a diagnostic report is sent as well (where the app failed and the same device and app details). We do not add your account identifier, your photos or anything you type, and we do not use this to track you.</li>
+<li><strong>Amplitude</strong> — usage analytics. It receives the events described above, your anonymous account identifier, an identifier of this installation, and the device model, iOS version, app version and language. We switched off its recording of IP address, country, region and city.</li>
+<li><strong>Apphud</strong> — subscriptions. It receives your anonymous account identifier, Apple's purchase records and basic device and app details, to show the plans and keep the purchase status.</li>
+<li><strong>AppsFlyer</strong> — measures which source an install came from, including Apple's own advertising reports. It receives an installation identifier, device and app details, the IP address, and the product and amount of a purchase. We do not send it your account identifier. We do not ask for or use the advertising identifier (IDFA).</li>
+<li><strong>Microsoft Clarity</strong> — screen replay, described above.</li>
+<li>There is no advertising in the app and no tracking across other companies' apps.</li>
+</ul>
+<p>These companies process the data for us under their own terms. None of them receives your photo from us, except Microsoft and Google in the separate roles named under "Photo recipients".</p>
+<h2>Your choices and rights</h2>
+<p>You can withdraw consent, delete your data, or write to us at <a href="mailto:playnowthisgame@gmail.com">playnowthisgame@gmail.com</a>. Depending on where you live, the law may give you the right to know what we hold about you, get a copy, correct it, delete it, or object to a decision we made on your request. Write to us to use any of these rights. Using them will not make the app worse for you. The app has no names or logins, so we may ask for a report number or purchase details to find your records.</p>
+<p>We do not sell your data or share it for advertising across other companies' apps and sites.</p>
+<h2>Face data</h2>
+<p>We do not create, collect or store a faceprint, face template or other measurement that identifies you. A photo with your face is used only to draw the haircut you asked for, with your consent. We do not sell, lease or trade photos. The Photo &amp; Face Data Policy has the details, including the retention schedule.</p>
+<h2>Children</h2>
+<p>Afado previews are not offered to anyone under 18. If you believe a minor used a preview, write to us.</p>
+<h2>Changes</h2>
+<p>The current version of this policy is always on this page, with its effective date at the top. If the recipients or the retention of photos change, the app asks for your consent again before sending a photo.</p>
+</main>
+<footer>© 2026 app-n-apps · <a href="mailto:playnowthisgame@gmail.com">playnowthisgame@gmail.com</a></footer>
+</body>
+</html>
